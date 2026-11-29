@@ -144,7 +144,7 @@ http://stream.vivamax.pro/AnimalPlanet/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Русские каналы",Baby time
 http://stream.vivamax.pro/BABYTIME/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Русские каналы",BCU Kids
-http://stream.vivamax.pro/BCU_Kids_4K/index.m3u8?token=be5e21b7d373
+http://stream.vivamax.pro/BCU_Kids_HD/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Русские каналы",Cartoon classics
 http://stream.vivamax.pro/CartoonClassicsHD/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Русские каналы",CineMan - kids
@@ -168,25 +168,25 @@ https://ipservice.tv/stream/http/wt89ekl7.streamoras.top/iptv/G9W86S6T3ZG67N/301
 #EXTINF:-1 group-title="Русские каналы",Venera TV - Советская классика
 https://ipservice.tv/stream/http/wt89ekl7.streamoras.top/iptv/G9W86S6T3ZG67N/30151/index.m3u8
 #EXTINF:-1 group-title="Русские каналы",Viju Explore
-https://ipservice.tv/stream/http/wt89ekl7.streamoras.top/iptv/G9W86S6T3ZG67N/9075/index.m3u8
+http://stream.vivamax.pro/VijuExplore/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Русские каналы",Viju History
-https://ipservice.tv/stream/http/wt89ekl7.streamoras.top/iptv/G9W86S6T3ZG67N/9060/index.m3u8
+http://stream.vivamax.pro/VijuHistory/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Русские каналы",Viju Nature
-https://ipservice.tv/stream/http/wt89ekl7.streamoras.top/iptv/G9W86S6T3ZG67N/9295/index.m3u8
+http://stream.vivamax.pro/VijuNature/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Русские каналы",Известия
-https://ipservice.tv/stream/http/wt89ekl7.streamoras.top/iptv/G9W86S6T3ZG67N/18039/index.m3u8
+http://stream.vivamax.pro/Izvestia/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Русские каналы",Карусель
-https://ipservice.tv/stream/http/wt89ekl7.streamoras.top/iptv/G9W86S6T3ZG67N/20012/index.m3u8
+http://stream.vivamax.pro/Karusel/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Русские каналы",КиноМульт
-https://ipservice.tv/stream/http/wt89ekl7.streamoras.top/iptv/G9W86S6T3ZG67N/20009/index.m3u8
+http://stream.vivamax.pro/KinoMult/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Русские каналы",Москва 24
-https://ipservice.tv/stream/http/wt89ekl7.streamoras.top/iptv/G9W86S6T3ZG67N/523/index.m3u8
+http://stream.vivamax.pro/Moskva24/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Русские каналы",Мир
-https://ipservice.tv/stream/http/wt89ekl7.streamoras.top/iptv/G9W86S6T3ZG67N/15119/index.m3u8
+http://stream.vivamax.pro/Mir/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Русские каналы",НТВ
-https://ipservice.tv/stream/http/wt89ekl7.streamoras.top/iptv/G9W86S6T3ZG67N/19405/index.m3u8
+http://stream.vivamax.pro/NTVOrig/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Русские каналы",Первый канал
-https://ipservice.tv/stream/http/wt89ekl7.streamoras.top/iptv/G9W86S6T3ZG67N/19241/index.m3u8
+http://stream.vivamax.pro/PerviOrig/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Русские каналы",РЕН ТВ
 https://ipservice.tv/stream/http/wt89ekl7.streamoras.top/iptv/G9W86S6T3ZG67N/19404/index.m3u8
 #EXTINF:-1 group-title="Русские каналы",Россия 1
