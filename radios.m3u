@@ -103,6 +103,12 @@ https://rtmp.baku.tv/hls/bakutv.m3u8
 https://yayin2.canlitv.fun/live/cbc.stream/playlist.m3u8?hash=2a793b2548120f053c5ec71a953da459
 #EXTINF:-1 group-title="Azərbaycan TV",CBC Sport
 https://cbcsport.tvstream.az/hls/stream3/stream.m3u8
+#EXTINF:-1 group-title="Azərbaycan TV",CBC Sport1
+https://cbcsport.tvstream.az/hls/stream3/stream.m3u8|User-Agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"&Referer="https://tvstream.az/"&Origin="https://tvstream.az"
+#EXTINF:-1 group-title="Azərbaycan TV",CBC Sport2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://tvstream.az/
+https://cbcsport.tvstream.az/hls/stream3/stream.m3u8
 #EXTINF:-1 group-title="Azərbaycan TV",Dünya TV
 https://yayin2.canlitv.fun/live/dunyatv.stream/playlist.m3u8?hash=2a793b2548120f053c5ec71a953da459
 #EXTINF:-1 group-title="Azərbaycan TV",Ictimai TV
