@@ -118,7 +118,7 @@ https://st2.mediabay.tv/RealTV/playlist.m3u8?token=b064ef14f7ef582c4f20d191a5af7
 #EXTINF:-1 group-title="Azərbaycan TV",Space TV
 https://yayin2.canlitv.fun/live/spacetv.stream/playlist.m3u8?hash=2a793b2548120f053c5ec71a953da459
 #EXTINF:-1 group-title="Azərbaycan TV",Xəzər TV
-https://yayin2.canlitv.fun/live/xezertv.stream/playlist.m3u8?hash=2a793b2548120f053c5ec71a953da459
+https://xezer.tvstream.az/hls/stream/index.m3u8
 
 #EXTINF:-1 group-title="Azərbaycan radio",Araz FM
 https://s14.myradiostream.com/30454/listen.mp3
