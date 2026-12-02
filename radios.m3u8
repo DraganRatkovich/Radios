@@ -1,5 +1,4 @@
 #EXTM3U
-
 #EXTINF:-1 group-title="ქართული ტელევიზია",იმედი
 http://stream.vivamax.pro/Imedi/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="ქართული ტელევიზია",Pos TV
@@ -36,6 +35,21 @@ http://stream.vivamax.pro/Silk2/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="ქართული სპორტული",Silk Sport 3
 http://stream.vivamax.pro/Silk3/index.m3u8?token=be5e21b7d373
 
+#EXTINF:-1 group-title="ქართული რადიო",არდაიდარდო
+https://tv.cdn.xsg.ge/cld9-0386/ardaidardo/index.m3u8
+#EXTINF:-1 group-title="ქართული რადიო",დარდიმანდი
+http://nue01-edge01.itdc.ge/fm-dardimandi-97.1/index.m3u8
+#EXTINF:-1 group-title="ქართული რადიო",რადიო ქართული
+http://213.238.180.199:8010/kartuliradio
+#EXTINF:-1 group-title="ქართული რადიო",რიონი FM
+https://video.rionitv.com/s;stream.mp3
+#EXTINF:-1 group-title="ქართული რადიო",რადიო სივრცე
+https://proxy.streamer.mediabox.ge/ice/8000/sivrce
+#EXTINF:-1 group-title="ქართული რადიო",ჩვენებური
+https://radio.cdn.xsg.ge/cld9-1050/chveneburi/index.m3u8
+#EXTINF:-1 group-title="ქართული რადიო",მარნეული FM
+http://stream.it-solutions.ge:8000/mp3-radiomarneulifm
+
 #EXTINF:-1 group-title="DG Plus",დიჯი+ Action
 http://stream.vivamax.pro/DigiplusActionHD/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="DG Plus",დიჯი+ Comedy
@@ -64,21 +78,6 @@ http://stream.vivamax.pro/DigiplusGeorgianHD/index.m3u8?token=be5e21b7d373
 http://stream.vivamax.pro/DigiplusPremiereHD/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="DG Plus",დიჯი+ Series
 http://stream.vivamax.pro/DigiplusSeriesHD/index.m3u8?token=be5e21b7d373
-
-#EXTINF:-1 group-title="ქართული რადიო",არდაიდარდო
-https://tv.cdn.xsg.ge/cld9-0386/ardaidardo/index.m3u8
-#EXTINF:-1 group-title="ქართული რადიო",დარდიმანდი
-http://nue01-edge01.itdc.ge/fm-dardimandi-97.1/index.m3u8
-#EXTINF:-1 group-title="ქართული რადიო",რადიო ქართული
-http://213.238.180.199:8010/kartuliradio
-#EXTINF:-1 group-title="ქართული რადიო",რიონი FM
-https://video.rionitv.com/s;stream.mp3
-#EXTINF:-1 group-title="ქართული რადიო",რადიო სივრცე
-https://proxy.streamer.mediabox.ge/ice/8000/sivrce
-#EXTINF:-1 group-title="ქართული რადიო",ჩვენებური
-https://radio.cdn.xsg.ge/cld9-1050/chveneburi/index.m3u8
-#EXTINF:-1 group-title="ქართული რადიო",მარნეული FM
-http://stream.it-solutions.ge:8000/mp3-radiomarneulifm
 
 #EXTINF:-1 group-title="Lounge radio",Soothing Jazz
 http://213.238.180.199:8020/soothingjazz
@@ -136,6 +135,100 @@ https://icecast.livetv.az/mediafm
 https://s39.myradiostream.com/:5458/listen.mp3
 #EXTINF:-1 group-title="Azərbaycan radio",Xəzər FM
 https://s40.myradiostream.com/22546/listen.mp3
+
+#EXTINF:-1 group-title="Türk TV",A Haber
+http://stream.vivamax.pro/A_Haber_TR/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Türk TV",A Spor
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
+#EXTINF:-1 group-title="Türk TV",ATV
+http://stream.vivamax.pro/ATV_TR/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Türk TV",CNN Türk
+http://stream.vivamax.pro/CNN_Turk/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Türk TV",Sinema 1001
+http://stream.vivamax.pro/Sinema1001/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Türk TV",Sinema 1002
+http://stream.vivamax.pro/Sinema1002/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Türk TV",Sinema Aile
+http://stream.vivamax.pro/SinemaAile/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Türk TV",Sinema Aile2
+http://stream.vivamax.pro/SinemaAile2/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Türk TV",Sinema Aksiyon2
+http://stream.vivamax.pro/SinemaAksiyon2/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Türk TV",Sinema komedi
+http://stream.vivamax.pro/SinemaKomedi/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Türk TV",Sinema komedi2
+http://stream.vivamax.pro/SinemaKomedi2/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Türk TV",DMAX
+http://stream.vivamax.pro/DMAX_TR/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Türk TV",Kanal 7
+http://stream.vivamax.pro/Kanal7_TR/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Türk TV",Kanal D
+http://stream.vivamax.pro/KanalD/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Türk TV",National Geographic
+http://stream.vivamax.pro/NatGeo_TR/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Türk TV",National Geographic Wild
+http://stream.vivamax.pro/NatGeoWild_TR/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Türk TV",NOW
+http://stream.vivamax.pro/Now_TR/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Türk TV",Power türk acoustic
+https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
+#EXTINF:-1 group-title="Türk TV",Show TV
+http://stream.vivamax.pro/ShowTR/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Türk TV",Star TV
+http://stream.vivamax.pro/Star_TR/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Türk TV",Tarım TV
+https://content.tvkur.com/l/c7e1da7mm25p552d9u9g/master.m3u8
+#EXTINF:-1 group-title="Türk TV",TGRT Haber
+http://stream.vivamax.pro/TGRT_Haber/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Türk TV",TV 4
+https://turkmedya-live.ercdn.net/tv4/tv4.m3u8
+#EXTINF:-1 group-title="Türk TV",TV 6
+https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
+#EXTINF:-1 group-title="Türk TV",TV 8
+http://stream.vivamax.pro/TV8_TR/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Türk TV",TV 8.5
+http://stream.vivamax.pro/TV8.5/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Türk TV",TV24
+https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
+#EXTINF:-1 group-title="Türk TV",Türksat7
+https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/playlist.m3u8
+#EXTINF:-1 group-title="Türk TV",TRT 1
+http://stream.vivamax.pro/TRT1/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Türk TV",TRT Çocuk
+http://stream.vivamax.pro/TRT_Cocuk/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Türk TV",TRT Diyanet Çocuk
+https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Türk TV",TRT Okul
+https://tv-e-okul01.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Türk TV",TRT Haber
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Türk TV",TRT Türk
+https://tv-trtturk.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 group-title="Türk radio",Enerji FM
+https://live.enerjiplay.com/stream/enerji?/;stream.mp3
+#EXTINF:-1 group-title="Türk radio",Joy Türk
+https://25533.live.streamtheworld.com/JOY_TURKAAC.aac
+#EXTINF:-1 group-title="Türk radio",Kalp FM
+https://yayin.kalpfm.com:8080/stream?/;stream.aac
+#EXTINF:-1 group-title="Türk radio",Kral pop
+https://ssldyg.radyotvonline.com/smil/smil:kralpop.smil/playlist.m3u8
+#EXTINF:-1 group-title="Türk radio",Kral pop Alternative
+https://dygedge.radyotvonline.net/kralpop/playlist.m3u8
+#EXTINF:-1 group-title="Türk radio",Number 1 Türk
+https://number1.radyotvonline.net/hls/play/number1_turk_fm.m3u8
+#EXTINF:-1 group-title="Türk radio",Pop Besk
+https://playerservices.streamtheworld.com/api/livestream-redirect/POPBESK128AAC.aac
+#EXTINF:-1 group-title="Türk radio",Power Türk
+https://live.powerapp.com.tr/powerturk/abr/playlist.m3u8
+#EXTINF:-1 group-title="Türk radio",Power Türk acoustic
+https://listen.powerapp.com.tr/powerturkakustik/abr/playlist.m3u8
+#EXTINF:-1 group-title="Türk radio",Radyo 34
+https://streams.tvrads.com/rawstream/radyo34
+#EXTINF:-1 group-title="Türk radio",Super 2 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER2128AAC.aac
+#EXTINF:-1 group-title="Türk radio",Viva Pop
+https://listen.radyotvonline.net/hls/play/viva_pop.m3u8
 
 #EXTINF:-1 group-title="Русские каналы",360 News
 http://stream.vivamax.pro/360News/index.m3u8?token=be5e21b7d373
@@ -209,98 +302,3 @@ http://stream.vivamax.pro/TNTOrig/index.m3u8?token=be5e21b7d373
 http://stream.vivamax.pro/Zvezda/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Русские каналы",Звезда Плюс
 http://stream.vivamax.pro/ZvezdaPlus/index.m3u8?token=be5e21b7d373
-
-#EXTINF:-1 group-title="Türk TV",A Haber
-http://stream.vivamax.pro/A_Haber_TR/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Türk TV",A Spor
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
-#EXTINF:-1 group-title="Türk TV",ATV
-http://stream.vivamax.pro/ATV_TR/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Türk TV",CNN Türk
-http://stream.vivamax.pro/CNN_Turk/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Türk TV",Sinema 1001
-http://stream.vivamax.pro/Sinema1001/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Türk TV",Sinema 1002
-http://stream.vivamax.pro/Sinema1002/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Türk TV",Sinema Aile
-http://stream.vivamax.pro/SinemaAile/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Türk TV",Sinema Aile2
-http://stream.vivamax.pro/SinemaAile2/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Türk TV",Sinema Aksiyon2
-http://stream.vivamax.pro/SinemaAksiyon2/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Türk TV",Sinema komedi
-http://stream.vivamax.pro/SinemaKomedi/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Türk TV",Sinema komedi2
-http://stream.vivamax.pro/SinemaKomedi2/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Türk TV",DMAX
-http://stream.vivamax.pro/DMAX_TR/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Türk TV",Kanal 7
-http://stream.vivamax.pro/Kanal7_TR/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Türk TV",Kanal D
-http://stream.vivamax.pro/KanalD/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Türk TV",National Geographic
-http://stream.vivamax.pro/NatGeo_TR/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Türk TV",National Geographic Wild
-http://stream.vivamax.pro/NatGeoWild_TR/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Türk TV",NOW
-http://stream.vivamax.pro/Now_TR/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Türk TV",Power türk acoustic
-https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
-#EXTINF:-1 group-title="Türk TV",Show TV
-http://stream.vivamax.pro/ShowTR/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Türk TV",Star TV
-http://stream.vivamax.pro/Star_TR/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Türk TV",Tarım TV
-https://content.tvkur.com/l/c7e1da7mm25p552d9u9g/master.m3u8
-#EXTINF:-1 group-title="Türk TV",TGRT Haber
-http://stream.vivamax.pro/TGRT_Haber/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Türk TV",TV 4
-https://turkmedya-live.ercdn.net/tv4/tv4.m3u8
-#EXTINF:-1 group-title="Türk TV",TV 6
-https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
-#EXTINF:-1 group-title="Türk TV",TV 8
-http://stream.vivamax.pro/TV8_TR/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Türk TV",TV 8.5
-http://stream.vivamax.pro/TV8.5/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Türk TV",TV24
-https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
-#EXTINF:-1 group-title="Türk TV",Türksat7
-https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/playlist.m3u8
-#EXTINF:-1 group-title="Türk TV",TRT 1
-http://stream.vivamax.pro/TRT1/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Türk TV",TRT Çocuk
-#EXTINF:-1 group-title="Türk TV",TRT Çocuk
-http://stream.vivamax.pro/TRT_Cocuk/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Türk TV",TRT Diyanet Çocuk
-https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 group-title="Türk TV",TRT Okul
-https://tv-e-okul01.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 group-title="Türk TV",TRT Haber
-https://tv-trthaber.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 group-title="Türk TV",TRT Türk
-https://tv-trtturk.medya.trt.com.tr/master.m3u8
-
-#EXTINF:-1 group-title="Türk radio",Enerji FM
-https://live.enerjiplay.com/stream/enerji?/;stream.mp3
-#EXTINF:-1 group-title="Türk radio",Joy Türk
-https://25533.live.streamtheworld.com/JOY_TURKAAC.aac
-#EXTINF:-1 group-title="Türk radio",Kalp FM
-https://yayin.kalpfm.com:8080/stream?/;stream.aac
-#EXTINF:-1 group-title="Türk radio",Kral pop
-https://ssldyg.radyotvonline.com/smil/smil:kralpop.smil/playlist.m3u8
-#EXTINF:-1 group-title="Türk radio",Kral pop Alternative
-https://dygedge.radyotvonline.net/kralpop/playlist.m3u8
-#EXTINF:-1 group-title="Türk radio",Number 1 Türk
-https://number1.radyotvonline.net/hls/play/number1_turk_fm.m3u8
-#EXTINF:-1 group-title="Türk radio",Pop Besk
-https://playerservices.streamtheworld.com/api/livestream-redirect/POPBESK128AAC.aac
-#EXTINF:-1 group-title="Türk radio",Power Türk
-https://live.powerapp.com.tr/powerturk/abr/playlist.m3u8
-#EXTINF:-1 group-title="Türk radio",Power Türk acoustic
-https://listen.powerapp.com.tr/powerturkakustik/abr/playlist.m3u8
-#EXTINF:-1 group-title="Türk radio",Radyo 34
-https://streams.tvrads.com/rawstream/radyo34
-#EXTINF:-1 group-title="Türk radio",Super 2 FM
-https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER2128AAC.aac
-#EXTINF:-1 group-title="Türk radio",Viva Pop
-https://listen.radyotvonline.net/hls/play/viva_pop.m3u8
