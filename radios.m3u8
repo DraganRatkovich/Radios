@@ -20,7 +20,7 @@ http://stream.vivamax.pro/SilkDoc/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="ქართული ტელევიზია",ობიექტივი
 http://stream.vivamax.pro/ObiektiviTV/index.m3u8?token=be5e21b7d373
 
-#EXTINF:-1 group-title="ქართული ტელევიზია",პირველი არხი სპორტი
+#EXTINF:-1 group-title="ქართული სპორტული",პირველი არხი სპორტი
 http://stream.vivamax.pro/1_Arkhi_Sport/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="ქართული სპორტული",Setanta Sports 1
 http://stream.vivamax.pro/setanta1ge/index.m3u8?token=be5e21b7d373
