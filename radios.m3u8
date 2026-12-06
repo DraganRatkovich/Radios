@@ -113,7 +113,7 @@ https://st2.mediabay.tv/RealTV/playlist.m3u8?token=b064ef14f7ef582c4f20d191a5af7
 #EXTINF:-1 group-title="Azərbaycan TV",Space TV
 https://yayin2.canlitv.fun/live/spacetv.stream/playlist.m3u8?hash=2a793b2548120f053c5ec71a953da459
 #EXTINF:-1 group-title="Azərbaycan TV",Xəzər TV
-https://xezer.tvstream.az/hls/stream/index.m3u8
+https://yayin2.canlitv.fun/live/xezertv.stream/playlist.m3u8?hash=2a793b2548120f053c5ec71a953da459
 
 #EXTINF:-1 group-title="Azərbaycan radio",Araz FM
 https://s14.myradiostream.com/30454/listen.mp3
@@ -289,6 +289,8 @@ http://stream.vivamax.pro/NationalGeographic/index.m3u8?token=be5e21b7d373
 http://stream.vivamax.pro/NatGeoWild/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Познавательные каналы",RTG TV
 http://stream.vivamax.pro/RTG-TV/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Познавательные каналы",TERRA
+http://stream.vivamax.pro/TERRA/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Познавательные каналы",Travel+Adventure
 http://stream.vivamax.pro/TravelAndAdventure/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Познавательные каналы",Travel channel
@@ -303,13 +305,26 @@ http://stream.vivamax.pro/VijuHistory/index.m3u8?token=be5e21b7d373
 http://stream.vivamax.pro/VijuNature/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Познавательные каналы",Viju planet
 http://stream.vivamax.pro/VijuPlanet/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Познавательные каналы",Глазами туриста
+http://stream.vivamax.pro/GlazamiTurista/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Познавательные каналы",История
 http://stream.vivamax.pro/Istoria/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Познавательные каналы",Моя планета
+http://stream.vivamax.pro/MoyaPlaneta/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Познавательные каналы",Моя стихия
+http://stream.vivamax.pro/MoyaStixia/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Познавательные каналы",Нано
+http://stream.vivamax.pro/Nano/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Познавательные каналы",Наука 2.0
 http://stream.vivamax.pro/Nauka2/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Познавательные каналы",Неизвестная Россия
+http://stream.vivamax.pro/NeizvestnayaRossia/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Познавательные каналы",Русская история
 http://stream.vivamax.pro/RusskayaIstoria/index.m3u8?token=be5e21b7d373
-
+#EXTINF:-1 group-title="Познавательные каналы",Тайны Галактики
+http://stream.vivamax.pro/TayniGalaktiki/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Познавательные каналы",Телепутешествия
+http://stream.vivamax.pro/Teleputeshestvia/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Детские каналы",2x2
 http://stream.vivamax.pro/2x2/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Детские каналы",Ani
