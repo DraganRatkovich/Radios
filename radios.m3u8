@@ -3,8 +3,6 @@
 http://stream.vivamax.pro/Imedi/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="ქართული ტელევიზია",Pos TV
 http://stream.vivamax.pro/PosTV/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 catchup-days="7" catchup-type="flussonic" tvg-id="PosTV (GE)" tvg-name="GE: Pos TV HD" group-title="ქართული არხებიHD🇬🇪" tvg-logo="http://logo.vivamax.pro/logo/postv.png",პოსTVAlternative
-http://stream.vivamax.pro/PosTV/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="ქართული ტელევიზია",პირველი არხი
 http://stream.vivamax.pro/1TV_GE/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="ქართული ტელევიზია",რუსთავი 2
