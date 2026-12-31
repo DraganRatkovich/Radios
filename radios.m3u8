@@ -96,20 +96,18 @@ https://yayin2.canlitv.fun/live/arb.stream/playlist.m3u8?hash=2a793b2548120f053c
 https://rtmp.baku.tv/hls/bakutv.m3u8
 #EXTINF:-1 group-title="Azərbaycan TV",CBC TV
 https://yayin2.canlitv.fun/live/cbc.stream/playlist.m3u8?hash=2a793b2548120f053c5ec71a953da459
-#EXTINF:-1 group-title="Azərbaycan TV",CBC Sport
-https://cbcsport.tvstream.az/hls/stream3/stream.m3u8
 #EXTINF:-1 group-title="Azərbaycan TV",Dünya TV
 https://stream.dunyatv.az/live/dunyatv.m3u8
 #EXTINF:-1 group-title="Azərbaycan TV",Ictimai TV
-https://st2.mediabay.tv/IctimaiTV/playlist.m3u8?token=b4aa9f8584b65dc8edd39b43a03442654c925f8f-527afdb7d48e9f7bb5050d9a0b0d529b-1795270200-1795259400
+https://operativmm.az/tvs/ictimai/stream6/stream720.m3u8
 #EXTINF:-1 group-title="Azərbaycan TV",Idman TV
-https://andro.evrenesoglu235.click/checklist/androstreamliveidm.m3u8
+https://operativmm.az/tvs/idman/stream4/stream.m3u8
 #EXTINF:-1 group-title="Azərbaycan TV",Max Music
 https://cdn4.yayin.com.tr/maxtv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Azərbaycan TV",Mədəniyət TV
 https://yayin2.canlitv.fun/live/medeniyettv.stream/playlist.m3u8?hash=2a793b2548120f053c5ec71a953da459
 #EXTINF:-1 group-title="Azərbaycan TV",Real TV
-https://st2.mediabay.tv/RealTV/playlist.m3u8?token=b064ef14f7ef582c4f20d191a5af732a0af335ac-5a73f5df901f20d451a306f3b3c03721-1795270347-1795259547
+https://operativmm.az/tvs/realtv/stream2/index.m3u8
 #EXTINF:-1 group-title="Azərbaycan TV",Space TV
 https://yayin2.canlitv.fun/live/spacetv.stream/playlist.m3u8?hash=2a793b2548120f053c5ec71a953da459
 #EXTINF:-1 group-title="Azərbaycan TV",Xəzər TV
@@ -228,44 +226,79 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER2128AAC.a
 #EXTINF:-1 group-title="Türk radio",Viva Pop
 https://listen.radyotvonline.net/hls/play/viva_pop.m3u8
 
-#EXTINF:-1 group-title="Русские каналы",360 News
-http://stream.vivamax.pro/360News/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Русские каналы",Velilla TV The X - Files
-http://stream.vivamax.pro/velillathexfiles4k/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Русские каналы",Домашний
 http://stream.vivamax.pro/Domashni/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Русские каналы",Известия
-http://stream.vivamax.pro/Izvestia/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Русские каналы",Москва 24
-http://stream.vivamax.pro/Moskva24/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Русские каналы",Мир
+#EXTINF:-1 group-title="Русские каналы",Звезда
+http://stream.vivamax.pro/Zvezda/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Русские каналы",Звезда Плюс
+http://stream.vivamax.pro/ZvezdaPlus/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Русские каналы",МИР
 http://stream.vivamax.pro/Mir/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Русские каналы",НТВ
 http://stream.vivamax.pro/NTVOrig/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Русские каналы",НТВ Мир
+http://stream.vivamax.pro/NTVMir/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Русские каналы",ОТР
+http://stream.vivamax.pro/OTR/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Русские каналы",Первый канал
 http://stream.vivamax.pro/PerviOrig/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Русские каналы",Пятый канал
 http://stream.vivamax.pro/PyatiKanalOrig/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Русские каналы",Пятница
+#EXTINF:-1 group-title="Русские каналы",Пятница!
 http://stream.vivamax.pro/Pyatnica/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Русские каналы",РЕН ТВ
 http://stream.vivamax.pro/RenTVOrig/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Русские каналы",Россия 1
 http://stream.vivamax.pro/Russia1Orig/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Русские каналы",Россия 24
-http://stream.vivamax.pro/Russia24/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Русские каналы",Россия К
 http://stream.vivamax.pro/RussiaK/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Русские каналы",РБК
-http://stream.vivamax.pro/RBK/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Русские каналы",Спас
+http://stream.vivamax.pro/Spas/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Русские каналы",СТС
 http://stream.vivamax.pro/STSOrig/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Русские каналы",ТВ Центр
+http://stream.vivamax.pro/TVC/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Русские каналы",ТВ-3
+http://stream.vivamax.pro/TV3/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="Русские каналы",ТНТ
 http://stream.vivamax.pro/TNTOrig/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Русские каналы",Звезда
-http://stream.vivamax.pro/Zvezda/index.m3u8?token=be5e21b7d373
-#EXTINF:-1 group-title="Русские каналы",Звезда Плюс
-http://stream.vivamax.pro/ZvezdaPlus/index.m3u8?token=be5e21b7d373
+
+#EXTINF:-1 group-title="Русские новости",360 Новости
+http://stream.vivamax.pro/360News/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Русские новости",78 канал
+http://stream.vivamax.pro/78/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Русские новости",BBC World News
+http://stream.vivamax.pro/BBCWorldNews/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Русские новости",CNN
+http://stream.vivamax.pro/CNN/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Русские новости",Euronews
+http://stream.vivamax.pro/Euronews/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Русские новости",RT
+http://stream.vivamax.pro/RT/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Русские новости",RT Doc
+http://stream.vivamax.pro/RTDoc/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Русские новости",RTVi
+http://stream.vivamax.pro/rtvi/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Русские новости",Вместе-РФ
+http://stream.vivamax.pro/VmesteRF/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Русские новости",Дождь
+http://stream.vivamax.pro/TVRain/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Русские новости",Известия
+http://stream.vivamax.pro/Izvestia/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Русские новости",МИР 24
+http://stream.vivamax.pro/Mir24/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Русские новости",Москва 24
+http://stream.vivamax.pro/Moskva24/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Русские новости",Настоящее время
+http://stream.vivamax.pro/NastoyasheeVremya/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Русские новости",Про Бизнес
+http://stream.vivamax.pro/ProBiznes/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Русские новости",РБК
+http://stream.vivamax.pro/RBK/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Русские новости",Россия 24
+http://stream.vivamax.pro/Russia24/index.m3u8?token=be5e21b7d373
+#EXTINF:-1 group-title="Русские новости",Соловьёв Live
+http://stream.vivamax.pro/SolLife/index.m3u8?token=be5e21b7d373
 
 #EXTINF:-1 group-title="Познавательные каналы",Animal Planet
 http://stream.vivamax.pro/AnimalPlanet/index.m3u8?token=be5e21b7d373
