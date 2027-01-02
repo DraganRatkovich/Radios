@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 catchup-days="7" catchup-type="flussonic" tvg-id="imedi (GE)" tvg-name="GE: Imedi" group-title="ქართული არხებიHD🇬🇪" tvg-logo="http://logo.vivamax.pro/logo/imedi.png",იმედი
+#EXTINF:-1 group-title="ქართული ტელევიზია",იმედი
 http://stream.vivamax.pro/Imedi/index.m3u8?token=be5e21b7d373
 #EXTINF:-1 group-title="ქართული ტელევიზია",Pos TV
 http://stream.vivamax.pro/PosTV/index.m3u8?token=be5e21b7d373
